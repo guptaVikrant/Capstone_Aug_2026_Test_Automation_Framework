@@ -48,7 +48,7 @@ class TestSchemaValidation:
         pass
 
     @pytest.mark.schema_validation
-    @pytest.mark.skip
+    #@pytest.mark.skip
     def test_schema_validation_for_inventory_level_by_stores_table_column_names_check(self, connect_mysql_database):
         pass
 
@@ -78,7 +78,24 @@ class TestSchemaValidation:
 
     @pytest.mark.skip
     def test_schema_validation_for_fact_inventory_table_column_data_type_check(self, connect_mysql_database):
-        pass
+        test_case_name = inspect.currentframe().f_code.co_name
+        logger.info(f"Starting test: {test_case_name}")
+        try:
+            expected_datatypes_dict = {'product_id':["int64"],
+                                        'store_id':["int64"],
+                                        'quantity_on_hand':["int64"],
+                                        'last_updated':["object"]
+                                               }
+            self.schema_validation.validate_column_datatypes(
+                        db_conn=connect_mysql_database,
+                        table_name = 'fact_inventory',
+                        expected_datatypes_dict=expected_datatypes_dict
+                    )
+            logger.info(f"succesfully competed test: {test_case_name}")
+        except Exception as e:
+            logger.error(f"test case failed {test_case_name}:{e}")
+            pytest.fail()
+        
 
     @pytest.mark.skip
     def test_schema_validation_for_monthly_sales_summary_table_column_data_type_check(self, connect_mysql_database):
