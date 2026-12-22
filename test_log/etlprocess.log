@@ -1,99 +1,94 @@
-2026-11-18 07:51:02,491-INFO-mysql databse connection is being established..
-2026-11-18 07:51:02,493-INFO-mysql databse connection has been established..
-2026-11-18 07:51:02,495-INFO-oracle databse connection is being established..
-2026-12026-11-18 07:51:02,600-INFO-expected data :   supplier_id         supplier_name  ... rating last_order_date
+2026-12-22 15:54:39,078-INFO-mysql databse connection is being established..
+2026-12-22 15:54:39,079-INFO-mysql databse connection has been established..
+2026-12-22 15:54:39,079-INFO-Starting test: test_data_extraction_supplier_file_stag
+22026-12-22 15:54:39,264-INFO-expected data :    product_id  store_id  quantity_on_hand last_updated
+0          101         1                50   2022026-12-22 15:54:40,683-ERROR-S3 file read failedAn error occurred (NoSuchBucket) when calling the GetObject operation: The specified bucket does not exist
+2026-12-22 15:54:40,684-INFO-expected data :None
+2026-12-22 15:54:40,763-ERROR-test_data_extraction_sales_file_stag validation failed (pymysql.err.ProgrammingError) (1146, "Table 'qa_sol_project.stag_sales' doesn't exist")
+[SQL: select * from stag_sales]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-12-22 15:54:41,109-INFO-mysql databse connection has been terminated..
+        30   2024-09-13
+11         104         5                20   2024-09-14
+12       2026-12-22 15:54:39,776-ERROR-test_data_extraction_supplier_file_stag validation failed (pymysql.err.ProgrammingError) (1146, "Table 'qa_sol_project.stag_supplier' doesn't exist")
+[SQL: select * from stag_supplier]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-12-22 15:54:40,363-INFO-mysql databse connection has been terminated..
+2026-12-22 15:54:45,371-INFO-mysql databse connection is being established..
+2026-12-22 15:54:45,371-INFO-mysql databse connection has been established..
+2026-12-22 15:54:45,372-INFO-Starting test: test_data_extraction_supplier_file_stag
+2026-12-22 15:54:45,383-INFO-expected data :   supplier_id         suppli2026-12-22 15:54:45,397-INFO-mysql databse connection is being established..
+2026-12-22 15:54:45,397-INFO-mysql databse connection has been established..
+2026-12-22 15:54:45,398-INFO-Starting test: test_data_extraction_product_file_stag
+2026-12-22 15:54:45,398-INFO-File already exists: test_data/product_data_from_linux.csv. Skipping download.
+2026-12-22 15:54:45,408-INFO-expected data :   product_id        product_name     category  ...  stock_quantity    brand rating
+0         101           iPhone 15  Smartphones  ...              50    Apple    4.8
+1         102  Samsung Galaxy S23  Smartphones  ...              75  Samsung    4.7
+2         103         Dell XPS 13      Laptops  ...              30     De2026-12-22 15:54:45,438-ERROR-test_data_extraction_supplier_file_stag validation failed (pymysql.err.ProgrammingError) (1146, "Table 'qa_sol_project.stag_supplier' doesn't exist")
+[SQL: select * from stag_supplier]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-12-22 15:54:45,574-INFO-mysql databse connection has been terminated..
+2026-12-22 15:54:50,583-INFO-mysql databse connection is being established..
+2026-12-22 15:54:50,584-INFO-mysql databse connection has been established..
+2026-12-22 15:54:50,584-INFO-Starting test: test_data_extraction_supplier_file_stag
+2026-12-22 15:54:50,595-INFO-expected data :   supplier_id         supplier_name  ... rating last_order_date
 0            1      ABC Distributors  ...    4.8      2024-11-20
 1            2     Global Goods Inc.  ...    4.3      2024-11-19
 2            3   GreenTech Solutions  ...    4.6      2024-11-18
 3            4              EuroWare  ...    4.2      2024-11-22
-4            5      Pacific Products  ...    4.7      2024-11-17
-5            6     Fresh Produce Co.  ...    4.4      2024-11-21
-6            7  TechCore Electronics  ...    4.9      2024-11-23
-7            8       HanYang Trading  ...    4.1      2024-11-16
-8            9         Indo Supplies  ...    4.3      2024-11-25
-9           10         LatAm Imports  ...    4.5      2024-11-20
+4            2026-12-22 15:54:50,624-INFO-mysql databse connection is being established..
+2026-12-22 15:54:50,624-INFO-mysql databse connection has been established..
+2026-12-22 15:54:50,625-INFO-Starting test: test_data_extraction_product_file_stag
+2026-12-22 15:54:50,625-INFO-File already exists: test_data/product_data_from_linux.csv. Skipping download.
+2026-12-22 15:54:50,636-INFO-expected data :   product_id  2026-12-22 15:54:50,674-ERROR-test_data_extraction_supplier_file_stag validation failed (pymysql.err.ProgrammingError) (1146, "Table 'qa_sol_project.stag_supplier' doesn't exist")
+[SQL: select * from stag_supplier]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-12-22 15:54:50,764-INFO-mysql databse connection has been terminated..
+14      Laptops  ...              25    Apple    4.9
+4         105     Sony WH-1000XM5   Headphones  ...             100     Sony    4.7
+5         106       Nike Air Zoom     Sneakers  ...             200     Nike    4.5
+6         107      Samsung 55" TV  Electronics  ...              40  Samsung    4.4
+7         108    Philips Hue Bulb   Smart Home  ...             500  Philips    4.8
+8         109     Fitbit Charge 5    Wearables  ...             150   Fitbit    4.6
+9         110   Kindle Paperwhite     eReaders  ...              80   Amazon    4.7
 
-[10 rows x 8 columns]
-2026-11-18 07:51:02,733-INFO-actual data :   supplier_id         supplier_name  ... rating last_order_date
-0            1      ABC Distributors  ...    4.8      2024-11-20
-1            2     Global Goods Inc.  ...    4.3      2024-11-19
-2            3   GreenTech Solutions  ...    4.6      2024-11-18
-3            4              EuroWare  ...    4.2      2024-11-22
-4            5      Pacific Products  ...    4.7      2024-11-17
-5            6     Fresh Produce Co.  ...    4.4      2024-11-21
-6            7  TechCore Electronics  ...    4.9      2024-11-23
-7            8       HanYang Trading  ...    4.1      2024-11-16
-8            9         Indo Supplies  ...    4.3      2024-11-25
-9           10         LatAm Imports  ...    4.5      2024-11-20
-
-[10 rows x 8 columns]
-2026-11-18 07:51:02,742-INFO-test_data_extraction_supplier_file_stag passed
-2026-11-18 07:51:02,743-INFO-succesfully competed test: test_data_extraction_supplier_file_stag
-2026-11-18 07:51:02,745-INFO-mysql databse connection has been terminated..
-2026-11-18 07:51:02,755-INFO-mysql databse connection is being established..
-2026-11-18 07:51:02,757-INFO-mysql databse connection has been established..
-2026-11-18 07:51:02,758-INFO-Starting test: test_data_extraction_sales_file_stag
-2026-11-18 07:51:02,758-INFO-Reading file from S3 bucket
-2026-11-18 07:51:02,830-INFO-Found credentials in shared credentials file: ~/.aws/credentials
-2026-11-18 07:51:04,433-ERROR-S3 file read failedAn error occurred (NoSuchKey) when calling the GetObject operation: The specified key does not exist.
-2026-11-18 07:51:04,436-INFO-expected data :None
-2026-11-18 07:51:04,475-INFO-actual data :    sales_id  product_id  store_id  quantity  price   sale_date region
-0          1         101         1        10   15.0  2026-09-01   High
-1          2         102         1         5   25.0  2026-09-01    Low
-2          3         103         2         7   20.0  2026-09-02   High
-3          4         104         2         3   30.0  2026-09-03    Low
-4          5         105         1        12   12.0  2026-09-05   High
-..       ...         ...       ...       ...    ...         ...    ...
-57        58         108         2         6   24.0  2026-09-08    Low
-58        59         109         3        11   19.0  2026-09-09   High
-59        60         110         4         9   17.0  2026-09-10    Low
-60        59         109         3        11   19.0  2026-11-03   High
-61        60         110         4         9   17.0  2026-09-10    Low
-
-[62 rows x 7 columns]
-2026-11-18 07:51:04,476-ERROR-test_data_extraction_sales_file_stag validation failed 'NoneType' object has no attribute 'apply'
-2026-11-18 07:51:05,305-INFO-mysql databse connection has been terminated..
-2026-11-18 07:51:10,317-INFO-mysql databse connection is being established..
-2026-11-18 07:51:10,318-INFO-mysql databse connection has been established..
-2026-11-18 07:51:10,319-INFO-Starting test: test_data_extraction_sales_file_stag
-2026-11-18 07:51:10,319-INFO-Reading file from S3 bucket
-2026-11-18 07:51:11,017-ERROR-S3 file read failedAn error occurred (NoSuchKey) when calling the GetObject operation: The specified key does not exist.
-2026-11-18 07:51:11,022-INFO-expected data :None
-2026-11-18 07:51:11,083-INFO-actual data :    sales_id  product_id  store_id  quantity  price   sale_date region
-0          1         101         1        10   15.0  2026-09-01   High
-1          2         102         1         5   25.0  2026-09-01    Low
-2          3         103         2         7   20.0  2026-09-02   High
-3          4         104         2         3   30.0  2026-09-03    Low
-4          5         105         1        12   12.0  2026-09-05   High
-..       ...         ...       ...       ...    ...         ...    ...
-57        58         108         2         6   24.0  2026-09-08    Low
-58        59         109         3        11   19.0  2026-09-09   High
-59        60         110         4         9   17.0  2026-09-10    Low
-60        59         109         3        11   19.0  2026-11-03   High
-61        60         110         4         9   17.0  2026-09-10    Low
-
-[62 rows x 7 columns]
-2026-11-18 07:51:11,083-ERROR-test_data_extraction_sales_file_stag validation failed 'NoneType' object has no attribute 'apply'
-2026-11-18 07:51:11,130-INFO-mysql databse connection has been terminated..
-2026-11-18 07:51:16,145-INFO-mysql databse connection is being established..
-2026-11-18 07:51:16,146-INFO-mysql databse connection has been established..
-2026-11-18 07:51:16,148-INFO-Starting test: test_data_extraction_sales_file_stag
-2026-11-18 07:51:16,149-INFO-Reading file from S3 bucket
-2026-11-18 07:51:16,883-ERROR-S3 file read failedAn error occurred (NoSuchKey) when calling the GetObject operation: The specified key does not exist.
-2026-11-18 07:51:16,886-INFO-expected data :None
-2026-11-18 07:51:16,913-INFO-actual data :    sales_id  product_id  store_id  quantity  price   sale_date region
-0          1         101         1        10   15.0  2026-09-01   High
-1          2         102         1         5   25.0  2026-09-01    Low
-2          3         103         2         7   20.0  2026-09-02   High
-3          4         104         2         3   30.0  2026-09-03    Low
-4          5         105         1        12   12.0  2026-09-05   High
-..       ...         ...       ...       ...    ...         ...    ...
-57        58         108         2         6   24.0  2026-09-08    Low
-58        59         109         3        11   19.0  2026-09-09   High
-59        60         110         4         9   17.0  2026-09-10    Low
-60        59         109         3        11   19.0  2026-11-03   High
-61        60         110         4         9   17.0  2026-09-10    Low
-
-[62 rows x 7 columns]
-2026-11-18 07:51:16,914-ERROR-test_data_extraction_sales_file_stag validation failed 'NoneType' object has no attribute 'apply'
-2026-11-18 07:51:16,947-INFO-mysql databse connection has been terminated..
+[10 rows x 7 columns]
+2026-12-22 15:54:50,708-ERROR-test_data_extraction_product_file_stag validation failed (pymysql.err.ProgrammingError) (1146, "Table 'qa_sol_project.stag_product' doesn't exist")
+[SQL: select * from stag_product]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-12-22 15:54:50,805-INFO-mysql databse connection has been terminated..
+uct_id  store_id  quantity_on_hand last_updated
+0          101         1                50   2024-09-01
+1          102         1                30   2024-09-02
+2          103         2                40   2024-09-03
+3          106         3                25   2024-09-06
+4          107         1                35   2024-09-07
+5          108         2                45   2024-09-08
+6          109         3                55   2024-09-09
+7          110         3                65   2024-09-10
+8          101         4                50   2024-09-11
+9          102         4                40   2024-09-12
+10         103         5                30   2024-09-13
+11         104         5                20   2024-09-14
+12         105         6                50   2024-09-15
+13         106         6                60   2024-09-16
+14         107         7                30   2024-09-17
+15         108         7                40   2024-09-18
+16         109         8                45   2024-09-19
+17         110         8                55   2024-09-20
+18         101         9                65   2024-09-21
+19         102         9                75   2024-09-22
+20         103        10                80   2024-09-23
+21         104        10                90   2024-09-24
+22         106         2               110   2024-09-26
+23         107         3               120   2024-09-27
+24         108         4               130   2024-09-28
+25         109         5               140   2024-09-29
+26         110         6               150   2024-09-30
+27         101         7               160   2024-10-01
+28         102         8               170   2024-10-02
+29         103         9               180   2024-10-03
+2026-12-22 15:54:50,746-ERROR-test_data_extraction_inventory_file_stag validation failed (pymysql.err.ProgrammingError) (1146, "Table 'qa_sol_project.stag_inventory' doesn't exist")
+[SQL: select * from stag_inventory]
+(Background on this error at: https://sqlalche.me/e/21/f405)
+2026-12-22 15:54:50,858-INFO-mysql databse connection has been terminated..

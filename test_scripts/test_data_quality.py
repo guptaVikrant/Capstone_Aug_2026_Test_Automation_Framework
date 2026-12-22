@@ -54,7 +54,14 @@ class TestDataQuality:
     @pytest.mark.data_quality
     @pytest.mark.skip
     def test_data_quality_file_size_of_supplier_data_json_file(self):
-        pass
+        try:
+            print("checking file size of supplier data json file")
+            file_status = self.file_utility.check_file_size("test_data/inventory_data.xml")
+            assert file_status is True,"Inventory data file is empty"
+        except Exception as e:
+                    logger.error(f"Error while cheking file size {e}")
+                    pytest.fail(f"Error while cheking file size {e}")
+
 
     @pytest.mark.data_quality
     @pytest.mark.skip

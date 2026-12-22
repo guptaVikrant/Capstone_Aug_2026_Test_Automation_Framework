@@ -2,7 +2,7 @@ import inspect
 
 import  pandas as pd
 from sqlalchemy import create_engine,text
-import cx_Oracle
+import oracledb
 import logging
 from test_configuration.etl_config import *
 import pytest
@@ -28,7 +28,7 @@ def connect_mysql_database():
 def connect_oracle_database():
     logger.info("oracle databse connection is being established..")
     oracle_conn = create_engine(
-        f"oracle+cx_oracle://{ORACLE_USER}:{ORACLE_PASSWORD}@{ORACLE_HOST}:{ORACLE_PORT}/{ORACLE_SERVICE}")
+        f"oracle+oracledb://{ORACLE_USER}:{ORACLE_PASSWORD}@{ORACLE_HOST}:{ORACLE_PORT}/{ORACLE_SERVICE}")
     logger.info("oracle databse connection has been established..")
     yield oracle_conn
     logger.info("oracle databse connection has been terminated..")
